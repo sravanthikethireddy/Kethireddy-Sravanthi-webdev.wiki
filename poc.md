@@ -1,0 +1,1 @@
+I created a search page. Entering an artist name retrieves their work.
